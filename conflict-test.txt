@@ -1,1 +1,3 @@
-Dong 1: Chinh sua tu nhanh database
+
+Dong 1: Da gop noi dung tu database va task-api
+
